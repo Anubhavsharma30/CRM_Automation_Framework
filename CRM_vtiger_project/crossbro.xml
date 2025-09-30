@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Suite">
+  <test  parallel="tests" name="Test1">
+  <parameter name="bro" value="Chrome"></parameter>
+    <classes>
+      <class name="TypesOfExecution.CrossBrowserTest"/>
+    </classes>
+  </test> 
+  <test  parallel="tests" name="Test2">
+  <parameter name="bro" value="Edge"></parameter>
+    <classes>
+      <class name="TypesOfExecution.CrossBrowserTest"/>
+    </classes>
+  </test> 
+  <test  parallel="tests" name="Test3">
+  <parameter name="bro" value="Firefox"></parameter>
+    <classes>
+      <class name="TypesOfExecution.CrossBrowserTest"/>
+    </classes>
+  </test> 
+</suite> 
